@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/ppce836-pavag/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"children":[["$","h1",null,{"children":"Hello World"}],["$","p",null,{"children":"Clément Pavageau"}],["$","p",null,{"children":"PPCE836 - Pipeline as Code"}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"6ceetG32vL51Nais7cgxv"}
+4:null
